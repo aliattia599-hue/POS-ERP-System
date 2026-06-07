@@ -1,0 +1,46 @@
+# Excel Files
+*.xlsx
+*.xls
+*.xlsm~
+
+# Backup Files
+*.bak
+*.backup
+~$*
+
+# System Files
+.DS_Store
+Thumbs.db
+*.temp
+
+# Sensitive Files
+*.password
+*.credentials
+*.key
+
+# Logs
+*.log
+logs/
+
+# Database Backups
+*.db.backup
+*.sqlite.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+desktop.ini
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+.env.local
+
+# Node Modules (if used)
+node_modules/
+npm-debug.log
